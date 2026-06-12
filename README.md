@@ -11,7 +11,6 @@ ABAP 기반 Backend 로직과 SAPUI5 화면을 연결하는 개발자를 지향�
 <img src="https://img.shields.io/badge/SAPUI5-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
 <img src="https://img.shields.io/badge/OData-4B8BBE?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Fiori-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 
 </div>
 
