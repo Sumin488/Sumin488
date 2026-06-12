@@ -1,6 +1,6 @@
 <div align="center">
 
-# 최수훈 | SAP ABAP & Fiori Developer
+# 이수민 | SAP ABAP & Fiori Developer
 
 SAP ERP 업무 프로세스를 이해하고,  
 ABAP 기반 Backend 로직과 SAPUI5 화면을 연결하는 개발자를 지향합니다.
@@ -136,6 +136,6 @@ Fiori 스타일의 결재 화면입니다.
 
 ## Contact
 
-- GitHub: https://github.com/깃허브아이디
+- GitHub: https://github.com/Sumin488
 - Portfolio: Notion / Google Sites 링크
-- Email: 이메일 주소
+- Email: l.sumin4884@gmail.com
